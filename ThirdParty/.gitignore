@@ -1,0 +1,10 @@
+# Ignore build directories
+build/
+bullet3_build/
+
+# Ignore downloaded/extracted libraries (if not using submodules)
+# Uncomment if manually downloading libraries
+# bullet3/
+
+# Keep submodule placeholder
+!.gitmodules

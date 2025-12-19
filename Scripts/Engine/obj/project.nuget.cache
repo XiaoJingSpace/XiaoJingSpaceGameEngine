@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "YdffLbI5ydU=",
+  "success": true,
+  "projectFilePath": "D:\\WorkSpace\\XiaoJingSpaceGameEngine\\Scripts\\Engine\\Engine.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\XiaoJingSpace\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Platform\CMakeFiles\EnginePlatform.dir\cmake_pch.cxx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform\PlatformManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform\Windows\WindowsPlatform.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform\pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform\PlatformAPI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform\PlatformManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform\Windows\WindowsPlatform.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Platform\CMakeFiles\EnginePlatform.dir\Debug\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Platform\CMakeFiles\EnginePlatform.dir\Release\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Platform\CMakeFiles\EnginePlatform.dir\MinSizeRel\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Platform\CMakeFiles\EnginePlatform.dir\RelWithDebInfo\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{617B74FE-C36F-32B0-8E4D-95C3B747EBF5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Precompile Header File">
+      <UniqueIdentifier>{F2B2E53B-AC7C-35E5-AF78-16EFEDE2DC0E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FB254563-8F9D-326B-9D88-02E6E191F4B0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

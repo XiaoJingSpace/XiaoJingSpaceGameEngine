@@ -1,0 +1,734 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{8C9618DD-4DA8-3F13-A51D-4EE202BCB8E0}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Keyword>Win32Proj</Keyword>
+    <Platform>x64</Platform>
+    <ProjectName>EngineCore</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">EngineCore.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">EngineCore_Debug</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">EngineCore.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">EngineCore</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">EngineCore.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">EngineCore_MinsizeRel</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">EngineCore.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">EngineCore_RelWithDebugInfo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>Disabled</Optimization>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;CMAKE_INTDIR="Debug";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;CMAKE_INTDIR=\"Debug\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;CMAKE_INTDIR="Release";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;CMAKE_INTDIR=\"Release\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MinSpace</Optimization>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;CMAKE_INTDIR="MinSizeRel";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;CMAKE_INTDIR=\"MinSizeRel\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /Zc:__cplusplus</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;CMAKE_INTDIR="RelWithDebInfo";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING;CMAKE_INTDIR=\"RelWithDebInfo\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\CMakeLists.txt">
+      <StdOutEncoding>UTF-8</StdOutEncoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\CMakeFiles\EngineCore.dir\cmake_pch.cxx">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\pch.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Log.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Component\Component.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Component\Component.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Component\ComponentRegistry.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Component\ComponentRegistry.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Component\ComponentSerializer.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Component\ComponentSerializer.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Core.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ECS\Component.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ECS\ECS.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ECS\System.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ECS\Types.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ECS\World.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ECS\World.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\GameObject\GameObject.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\GameObject\GameObject.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\GameObject\GameObjectData.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\GameObject\GameObjectData.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\GameObject\GameObjectSerializer.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\GameObject\GameObjectSerializer.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Log.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Bounds.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Color.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Math.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Matrix4d.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Plane.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Quaterniond.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Ray.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Rect.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Vector2d.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Math\Vector3d.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Prefab\PrefabConnection.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Prefab\PrefabConnection.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Prefab\PrefabInstance.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Prefab\PrefabOverride.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Prefab\PrefabOverride.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Project\ProjectSettings.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Project\ProjectSettings.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Reflection\Reflection.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Reflection\Reflection.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Scene\Scene.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Scene\Scene.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Scene\SceneSerializer.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Scene\SceneSerializer.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ScriptBindings.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ScriptBindings.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ScriptableObject\ScriptableObject.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\ScriptableObject\ScriptableObject.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\BinarySerializer.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\BinarySerializer.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\Deserializer.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\ISerializable.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\JSONParser.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\JSONParser.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\JSONSerializer.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\JSONSerializer.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\JSONValue.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\SerializationFormat.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Serialization\Serializer.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Transform\Transform.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Utils\GUID.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Utils\GUID.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Utils\GUIDHash.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Utils\ObjectID.cpp">
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Debug/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Debug/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/Release/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/Release/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/MinSizeRel/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/MinSizeRel/cmake_pch.pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/CMakeFiles/EngineCore.dir/RelWithDebInfo/cmake_pch.hxx</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Core/EngineCore.dir/RelWithDebInfo/cmake_pch.pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Utils\ObjectID.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\Utils\RefCounted.h" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\CMakeFiles\EngineCore.dir\Debug\cmake_pch.hxx" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\CMakeFiles\EngineCore.dir\Release\cmake_pch.hxx" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\CMakeFiles\EngineCore.dir\MinSizeRel\cmake_pch.hxx" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\CMakeFiles\EngineCore.dir\RelWithDebInfo\cmake_pch.hxx" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\ZERO_CHECK.vcxproj">
+      <Project>{B6FD2002-A2B5-3863-B3DC-51534B768C62}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

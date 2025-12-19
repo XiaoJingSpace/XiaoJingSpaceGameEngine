@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorAPI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\SelectionManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\HierarchyPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\InspectorPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ConsolePanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ProjectPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\SceneViewPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\GameViewPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Toolbar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\MenuBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Gizmo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\LayoutManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\UndoSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ShortcutManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\FileOperations.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\AssetPreview.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ClipboardManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\PropertyEditor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\UndoCommands.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AboutWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\SettingsWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\PreferencesWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AssetBrowserWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AnimationWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AnimatorWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\TimelineWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\PrefabModeWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\ProfilerWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\ShaderEditorWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\LightingWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AudioMixerWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\PackageManagerWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AssetBundleWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\AnimationCurveEditor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\StateMachineEditor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\TimelineEditor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ShaderGraphEditor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ProfilerDataCollector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\VersionControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\BuildSettings\BuildSettingsPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\IconManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ImGuizmoWrapper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\AssetTagManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorUtility.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\SerializedObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\MenuItemRegistry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Gizmos.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ThemeManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorPrefs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\FileDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\PropertyDrawer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Handles.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ScriptableObjectEditor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorUI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\ImGuiIntegration\ImGuiRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorAPI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\SelectionManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\HierarchyPanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\InspectorPanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ConsolePanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ProjectPanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\SceneViewPanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\GameViewPanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Toolbar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\MenuBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Gizmo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\LayoutManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\UndoSystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ShortcutManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\FileOperations.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\AssetPreview.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ClipboardManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\PropertyEditor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\UndoCommands.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AboutWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\SettingsWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\PreferencesWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AssetBrowserWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AnimationWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AnimatorWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\TimelineWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\PrefabModeWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\ProfilerWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\ShaderEditorWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\LightingWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AudioMixerWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\PackageManagerWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Windows\AssetBundleWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\AnimationCurveEditor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\StateMachineEditor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\TimelineEditor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ShaderGraphEditor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ProfilerDataCollector.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\VersionControl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\BuildSettings\BuildSettingsPanel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\IconManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ImGuizmoWrapper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\AssetTagManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorUtility.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\SerializedObject.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\MenuItemRegistry.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Gizmos.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ThemeManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorPrefs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\FileDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\PropertyDrawer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\Handles.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\ScriptableObjectEditor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\Editor\EditorUI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\ImGuiIntegration\ImGuiRenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\UI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{617B74FE-C36F-32B0-8E4D-95C3B747EBF5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FB254563-8F9D-326B-9D88-02E6E191F4B0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

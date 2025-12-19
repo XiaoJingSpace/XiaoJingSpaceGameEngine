@@ -1,0 +1,7 @@
+# Example .gitmodules file
+# Copy this to the project root as .gitmodules if using git submodules
+
+[submodule "ThirdParty/bullet3"]
+	path = ThirdParty/bullet3
+	url = https://github.com/bulletphysics/bullet3.git
+	branch = master

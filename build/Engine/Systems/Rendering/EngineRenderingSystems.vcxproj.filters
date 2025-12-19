@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\Camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\Light.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\MeshRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\LightingSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\RenderSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\ShadowSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\PostProcessing\PostProcessingStack.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\PostProcessing\PostProcessEffect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\Camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\Light.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\MeshRenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\LightingSystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\RenderSystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\ShadowSystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\PostProcessing\PostProcessingStack.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\PostProcessing\PostProcessEffect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Rendering\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{617B74FE-C36F-32B0-8E4D-95C3B747EBF5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FB254563-8F9D-326B-9D88-02E6E191F4B0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

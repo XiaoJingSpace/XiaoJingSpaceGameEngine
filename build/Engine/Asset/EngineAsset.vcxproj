@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A5E56BAE-9C31-3B8F-A049-5E5F6D19CABD}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Keyword>Win32Proj</Keyword>
+    <Platform>x64</Platform>
+    <ProjectName>EngineAsset</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">EngineAsset.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">EngineAsset_Debug</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">EngineAsset.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">EngineAsset</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">EngineAsset.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">EngineAsset_MinsizeRel</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">EngineAsset.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">EngineAsset_RelWithDebugInfo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;OPENGL_AVAILABLE;DIRECTX_AVAILABLE;BULLET_PHYSICS_AVAILABLE;CMAKE_INTDIR="Debug";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;OPENGL_AVAILABLE;DIRECTX_AVAILABLE;BULLET_PHYSICS_AVAILABLE;CMAKE_INTDIR=\"Debug\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;OPENGL_AVAILABLE;DIRECTX_AVAILABLE;BULLET_PHYSICS_AVAILABLE;CMAKE_INTDIR="Release";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;OPENGL_AVAILABLE;DIRECTX_AVAILABLE;BULLET_PHYSICS_AVAILABLE;CMAKE_INTDIR=\"Release\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;OPENGL_AVAILABLE;DIRECTX_AVAILABLE;BULLET_PHYSICS_AVAILABLE;CMAKE_INTDIR="MinSizeRel";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;OPENGL_AVAILABLE;DIRECTX_AVAILABLE;BULLET_PHYSICS_AVAILABLE;CMAKE_INTDIR=\"MinSizeRel\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;OPENGL_AVAILABLE;DIRECTX_AVAILABLE;BULLET_PHYSICS_AVAILABLE;CMAKE_INTDIR="RelWithDebInfo";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;OPENGL_AVAILABLE;DIRECTX_AVAILABLE;BULLET_PHYSICS_AVAILABLE;CMAKE_INTDIR=\"RelWithDebInfo\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Scripting\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Physics;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\bullet3\src;D:\WorkSpace\XiaoJingSpaceGameEngine\build\bullet3_build\src;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imguizmo;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Input\..\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\CMakeLists.txt">
+      <StdOutEncoding>UTF-8</StdOutEncoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Asset/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Asset/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-3.18\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\FindZLIB.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\SelectLibraryConfigurations.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Asset\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Asset/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Asset/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-3.18\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\FindZLIB.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\SelectLibraryConfigurations.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Asset\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Asset/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Asset/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-3.18\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\FindZLIB.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\SelectLibraryConfigurations.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Asset\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Asset/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Asset/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-3.18\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\FindZLIB.cmake;C:\Program Files\CMake\share\cmake-3.18\Modules\SelectLibraryConfigurations.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Asset\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\Asset.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\AssetManager.cpp" />
+    <ClInclude Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\TextureTypes.h" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\TextureAsset.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\TextureImporter.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\TextureManager.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\ShaderAsset.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\ShaderLabParser.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\ShaderCompiler.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\Material.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\AnimationClip.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\TimelineAsset.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\PrefabAsset.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\PrefabVariant.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\PrefabManager.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\AssetDatabase.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\AudioClip.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\AudioImporter.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\MeshAsset.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\ModelImporter.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\AssetBundle.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\AssetBundleManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\UI\EngineUI.vcxproj">
+      <Project>{5DF2A987-CD19-3454-BAA5-C549C26DAB09}</Project>
+      <Name>EngineUI</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

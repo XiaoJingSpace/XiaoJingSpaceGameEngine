@@ -1,0 +1,72 @@
+name: Test
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  test-cpp:
+    name: C++ Tests
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        submodules: recursive
+    
+    - name: Install Dependencies (Linux)
+      if: matrix.os == 'ubuntu-latest'
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y build-essential cmake libgl1-mesa-dev
+    
+    - name: Install Dependencies (macOS)
+      if: matrix.os == 'macos-latest'
+      run: |
+        brew install cmake
+    
+    - name: Configure CMake
+      run: |
+        cmake -B build -S . -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTS=ON
+    
+    - name: Build
+      run: |
+        cmake --build build --config Debug
+    
+    - name: Run C++ Tests
+      run: |
+        cd build
+        ctest --output-on-failure --verbose
+
+  test-csharp:
+    name: C# Tests
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '6.0.x'
+    
+    - name: Restore Dependencies
+      run: |
+        dotnet restore Scripts/Engine/Engine.csproj
+        dotnet restore Scripts/Engine.Tests/Engine.Tests.csproj
+    
+    - name: Build C# Engine
+      run: |
+        dotnet build Scripts/Engine/Engine.csproj --no-restore
+    
+    - name: Run C# Tests
+      run: |
+        dotnet test Scripts/Engine.Tests/Engine.Tests.csproj --no-build --verbosity normal

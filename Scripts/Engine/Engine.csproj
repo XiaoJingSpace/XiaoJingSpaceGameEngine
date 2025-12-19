@@ -1,0 +1,76 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <OutputPath>$(SolutionDir)bin\$(Configuration)\</OutputPath>
+    <AssemblyName>Engine</AssemblyName>
+    <RootNamespace>Engine</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <EnableCompressionInSingleFile>false</EnableCompressionInSingleFile>
+  </PropertyGroup>
+  
+  <!-- Enable Native AOT exports (for UnmanagedCallersOnly) -->
+  <PropertyGroup Condition="'$(Configuration)'=='Release'">
+    <PublishAot>false</PublishAot>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)'=='Debug'">
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)'=='Release'">
+    <DefineConstants>TRACE</DefineConstants>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Core Scripting System -->
+    <Compile Include="Scripting\Component.cs" />
+    <Compile Include="Scripting\Coroutine.cs" />
+    <Compile Include="Scripting\Debug.cs" />
+    <Compile Include="Scripting\GameObject.cs" />
+    <Compile Include="Scripting\LifecycleScheduler.cs" />
+    <Compile Include="Scripting\MonoBehaviour.cs" />
+    <Compile Include="Scripting\Object.cs" />
+    <Compile Include="Scripting\Reflection.cs" />
+    <Compile Include="Scripting\ScriptingExports.cs" />
+    <Compile Include="Scripting\Time.cs" />
+    
+    <!-- Runtime Components -->
+    <Compile Include="Runtime\Transform.cs" />
+    
+    <!-- Math -->
+    <Compile Include="Math\Vector2.cs" />
+    <Compile Include="Math\Vector3.cs" />
+    <Compile Include="Math\Vector4.cs" />
+    <Compile Include="Math\Quaternion.cs" />
+    <Compile Include="Math\Matrix4x4.cs" />
+    <Compile Include="Math\Mathf.cs" />
+    
+    <!-- Physics -->
+    <Compile Include="Physics\Physics.cs" />
+    <Compile Include="Physics\RaycastHit.cs" />
+    <Compile Include="Physics\Collision.cs" />
+    <Compile Include="Physics\Collider.cs" />
+    <Compile Include="Physics\Rigidbody.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Memory" Version="4.5.5" />
+  </ItemGroup>
+
+  <!-- P/Invoke Library Path -->
+  <PropertyGroup>
+    <RuntimeIdentifier Condition="'$(OS)' == 'Windows_NT'">win-x64</RuntimeIdentifier>
+    <RuntimeIdentifier Condition="'$(OS)' != 'Windows_NT'">linux-x64</RuntimeIdentifier>
+  </PropertyGroup>
+
+</Project>

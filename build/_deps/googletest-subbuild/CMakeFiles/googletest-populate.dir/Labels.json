@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/363f46193b34f79a572f3b33a567a5f2/googletest-populate.rule"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/9d17489522f702df7966a76954de2bdf/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/c24a42d967dee88ed25129456ab63500/googletest-populate-install.rule"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/c24a42d967dee88ed25129456ab63500/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/c24a42d967dee88ed25129456ab63500/googletest-populate-download.rule"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/c24a42d967dee88ed25129456ab63500/googletest-populate-update.rule"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/c24a42d967dee88ed25129456ab63500/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/c24a42d967dee88ed25129456ab63500/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/c24a42d967dee88ed25129456ab63500/googletest-populate-build.rule"
+		},
+		{
+			"file" : "D:/WorkSpace/XiaoJingSpaceGameEngine/build/_deps/googletest-subbuild/CMakeFiles/c24a42d967dee88ed25129456ab63500/googletest-populate-test.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}

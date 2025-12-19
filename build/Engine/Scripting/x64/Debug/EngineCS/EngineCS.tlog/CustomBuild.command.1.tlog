@@ -1,0 +1,32 @@
+^D:\WORKSPACE\XIAOJINGSPACEGAMEENGINE\BUILD\CMAKEFILES\E80862A22618EB45BB20FCC6E8A34234\ENGINE.DLL.RULE
+setlocal
+cd D:\WorkSpace\XiaoJingSpaceGameEngine\Scripts
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\dotnet\dotnet.exe" build D:/WorkSpace/XiaoJingSpaceGameEngine/Scripts/Engine/Engine.csproj --configuration Debug --output D:/WorkSpace/XiaoJingSpaceGameEngine/build/bin/Engine --verbosity minimal
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\WORKSPACE\XIAOJINGSPACEGAMEENGINE\BUILD\CMAKEFILES\95AD666D1DE125B4F2F14D1971D9CBDC\ENGINECS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\WORKSPACE\XIAOJINGSPACEGAMEENGINE\ENGINE\SCRIPTING\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Scripting/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

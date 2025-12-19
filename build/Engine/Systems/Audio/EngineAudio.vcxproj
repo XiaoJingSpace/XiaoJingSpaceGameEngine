@@ -1,0 +1,335 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{E4309530-0A15-3768-9BCD-79E0EDB1709D}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Keyword>Win32Proj</Keyword>
+    <Platform>x64</Platform>
+    <ProjectName>EngineAudio</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">EngineAudio.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">EngineAudio_Debug</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">EngineAudio.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">EngineAudio</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">EngineAudio.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">EngineAudio_MinsizeRel</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\lib\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">EngineAudio.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">EngineAudio_RelWithDebugInfo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;CMAKE_INTDIR="Debug";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;CMAKE_INTDIR=\"Debug\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="Release";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"Release\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="MinSizeRel";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"MinSizeRel\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="RelWithDebInfo";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"RelWithDebInfo\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\..\..\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Core\..\UI;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui;D:\WorkSpace\XiaoJingSpaceGameEngine\ThirdParty\imgui\backends;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Core;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Renderer;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Application;D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Asset\..\Platform;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\CMakeLists.txt">
+      <StdOutEncoding>UTF-8</StdOutEncoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Systems/Audio/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Systems/Audio/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Systems\Audio\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Systems/Audio/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Systems/Audio/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Systems\Audio\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Systems/Audio/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Systems/Audio/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Systems\Audio\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/WorkSpace/XiaoJingSpaceGameEngine/Engine/Systems/Audio/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/WorkSpace/XiaoJingSpaceGameEngine -BD:/WorkSpace/XiaoJingSpaceGameEngine/build --check-stamp-file D:/WorkSpace/XiaoJingSpaceGameEngine/build/Engine/Systems/Audio/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Systems\Audio\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\AudioSource.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\AudioListener.cpp" />
+    <ClCompile Include="D:\WorkSpace\XiaoJingSpaceGameEngine\Engine\Systems\Audio\AudioManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\ZERO_CHECK.vcxproj">
+      <Project>{B6FD2002-A2B5-3863-B3DC-51534B768C62}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\ThirdParty\bullet3_build\src\Bullet3Common\Bullet3Common.vcxproj">
+      <Project>{F6341C7E-B542-32C2-810C-B9EFC24CE2F0}</Project>
+      <Name>Bullet3Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\ThirdParty\bullet3_build\src\BulletCollision\BulletCollision.vcxproj">
+      <Project>{38DB22BD-F904-3F56-AFF7-4714643EA97F}</Project>
+      <Name>BulletCollision</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\ThirdParty\bullet3_build\src\BulletDynamics\BulletDynamics.vcxproj">
+      <Project>{54836702-68D7-39A5-9DB0-C1CD7DE385B0}</Project>
+      <Name>BulletDynamics</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Asset\EngineAsset.vcxproj">
+      <Project>{A5E56BAE-9C31-3B8F-A049-5E5F6D19CABD}</Project>
+      <Name>EngineAsset</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Core\EngineCore.vcxproj">
+      <Project>{8C9618DD-4DA8-3F13-A51D-4EE202BCB8E0}</Project>
+      <Name>EngineCore</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Systems\Input\EngineInput.vcxproj">
+      <Project>{5D0FA447-531B-3888-9ABC-A620829508A6}</Project>
+      <Name>EngineInput</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Systems\Physics\EnginePhysics.vcxproj">
+      <Project>{3AB24B20-7F3B-37AC-96D1-6203DD8C2C21}</Project>
+      <Name>EnginePhysics</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Platform\EnginePlatform.vcxproj">
+      <Project>{110290F5-C987-310D-AE74-1BC1A037AF65}</Project>
+      <Name>EnginePlatform</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Renderer\EngineRenderer.vcxproj">
+      <Project>{04758645-3EA4-3FD8-B812-4270552D8B16}</Project>
+      <Name>EngineRenderer</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\Engine\Scripting\EngineScripting.vcxproj">
+      <Project>{64BC740C-CDBF-3D12-9C45-99BE1074F9D0}</Project>
+      <Name>EngineScripting</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\ThirdParty\bullet3_build\src\LinearMath\LinearMath.vcxproj">
+      <Project>{9B88B1F9-7733-317F-8584-0176CFD7784D}</Project>
+      <Name>LinearMath</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\ThirdParty\imgui.vcxproj">
+      <Project>{2D7BE05F-D101-3906-BA13-7F193FFF5483}</Project>
+      <Name>imgui</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\WorkSpace\XiaoJingSpaceGameEngine\build\ThirdParty\imguizmo.vcxproj">
+      <Project>{6FB3315B-3B9C-3AED-957D-7F98D0FCCE9F}</Project>
+      <Name>imguizmo</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
